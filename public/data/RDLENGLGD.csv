@@ -71,6 +71,18 @@
 "Total length of roads","2024/25","Newry, Mourne and Down",0,28.8995,321.625,290.005,604.298,1837.893,3082.7205
 "Total length of roads","2024/25","Ards and North Down",0,26.389,136.314,57.7895,165.564,793.147,1179.2035
 "Total length of roads","2024/25","Northern Ireland",114.6835,270.0955,2028.956,2941.8825,4728.7575,15885.738,25970.113
+"Total length of roads","2025/26","Antrim and Newtownabbey",35.079,28.557,101.02,156.9805,238.3455,840.748,1400.73
+"Total length of roads","2025/26","Armagh City, Banbridge and Craigavon",25.47,29.913,231.704,396.64,677.4,2238.012,3599.139
+"Total length of roads","2025/26","Belfast",12.3695,21.1345,92.305,50.755,36.187,886.309,1099.06
+"Total length of roads","2025/26","Causeway Coast and Glens",0,20.317,275.721,465.872,445.937,1459.356,2667.203
+"Total length of roads","2025/26","Derry City and Strabane",0,31.057,77.53,265.549,453.804,1541.175,2369.115
+"Total length of roads","2025/26","Fermanagh and Omagh",0,0.57,319.382,454.092,879.078,2350.022,4003.144
+"Total length of roads","2025/26","Lisburn and Castlereagh",25.582,11.9195,111.281,141.759,227.616,875.364,1393.5215
+"Total length of roads","2025/26","Mid and East Antrim",7.3,38.004,152.377,235.8445,308.577,1027.048,1769.1505
+"Total length of roads","2025/26","Mid Ulster",8.883,33.343,210.008,426.374,691.94,2060.906,3431.454
+"Total length of roads","2025/26","Newry, Mourne and Down",0,28.8995,321.625,290.005,604.298,1840.811,3085.6385
+"Total length of roads","2025/26","Ards and North Down",0,26.389,136.274,57.7895,165.564,796.743,1182.7595
+"Total length of roads","2025/26","Northern Ireland",114.6835,270.1035,2029.227,2941.6605,4728.7465,15916.494,26000.915
 "Percentage of total length of road class","2019/20","Antrim and Newtownabbey",30.66202091,9.314020459,5.219015724,5.157276326,5.045049619,5.220517356,5.33133097
 "Percentage of total length of road class","2019/20","Armagh City, Banbridge and Craigavon",22.18641115,16.38872174,7.381829269,8.107430667,6.527382003,6.411435152,6.792047203
 "Percentage of total length of road class","2019/20","Belfast",10.77526132,11.34273188,6.59684749,1.984280951,3.494174965,4.953599572,4.517696273
@@ -143,3 +155,15 @@
 "Percentage of total length of road class","2024/25","Newry, Mourne and Down",0,10.69973398,15.85174839,9.857803634,12.77921314,11.56945305,11.87026217
 "Percentage of total length of road class","2024/25","Ards and North Down",0,9.770247931,6.718430562,1.964371453,3.5012157,4.992824381,4.540617517
 "Percentage of total length of road class","2024/25","Northern Ireland",100,100,100,100,100,100,100
+"Percentage of total length of road class","2025/26","Antrim and Newtownabbey",30.58766082,10.57261383,4.978250339,5.336458779,5.04035266,5.28224369,5.387233488
+"Percentage of total length of road class","2025/26","Armagh City, Banbridge and Craigavon",22.20894898,11.07464361,11.41833812,13.48354101,14.32514938,14.06096091,13.84235516
+"Percentage of total length of road class","2025/26","Belfast",10.78577127,7.824593165,4.548776455,1.725386053,0.765255655,5.568493916,4.227005088
+"Percentage of total length of road class","2025/26","Causeway Coast and Glens",0,7.521931408,13.58748923,15.8370417,9.430342692,9.168828261,10.25811207
+"Percentage of total length of road class","2025/26","Derry City and Strabane",0,11.49818496,3.820666687,9.027180397,9.596708134,9.682879911,9.111660109
+"Percentage of total length of road class","2025/26","Fermanagh and Omagh",0,0.211030216,15.73909671,15.4365876,18.59008513,14.7646963,15.39616587
+"Percentage of total length of road class","2025/26","Lisburn and Castlereagh",22.30660906,4.412938003,5.483910869,4.819012935,4.813453206,5.499728772,5.359509463
+"Percentage of total length of road class","2025/26","Mid and East Antrim",6.365344622,14.07016199,7.50911554,8.017393578,6.52555598,6.452727592,6.804185545
+"Percentage of total length of road class","2025/26","Mid Ulster",7.745665244,12.34452719,10.34916251,14.49433067,14.63263044,12.94824099,13.19743555
+"Percentage of total length of road class","2025/26","Newry, Mourne and Down",0,10.69941708,15.84963141,9.858547579,12.77924287,11.56543018,11.86742274
+"Percentage of total length of road class","2025/26","Ards and North Down",0,9.769958553,6.715562133,1.964519699,3.501223844,5.005769487,4.548914913
+"Percentage of total length of road class","2025/26","Northern Ireland",100,100,100,100,100,100,100

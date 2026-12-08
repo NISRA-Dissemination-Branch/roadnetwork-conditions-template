@@ -1,7 +1,7 @@
 {
   "SCANNERLGD": {
     "label": "Condition of Roads by Roads Class",
-    "updated": "2025-11-26",
+    "updated": "2026-12-02",
     "subject": 157,
     "product": "RNRC",
     "variables": [
@@ -23,7 +23,8 @@
           "2021/22": "2021/22",
           "2022/23": "2022/23",
           "2023/24": "2023/24",
-          "2024/25": "2024/25"
+          "2024/25": "2024/25",
+          "2025/26": "2025/26"
         }
       },
       {
@@ -57,7 +58,7 @@
   },
   "SDRLGD": {
     "label": "Surface Defects Repaired",
-    "updated": "2025-11-26",
+    "updated": "2026-12-02",
     "subject": 157,
     "product": "RNRSD",
     "variables": [
@@ -77,7 +78,8 @@
           "2021/22": "2021/22",
           "2022/23": "2022/23",
           "2023/24": "2023/24",
-          "2024/25": "2024/25"
+          "2024/25": "2024/25",
+          "2025/26": "2025/26"
         }
       },
       {
@@ -102,7 +104,7 @@
   },
   "SDILGD": {
     "label": "Surface Defects Instructed",
-    "updated": "2025-11-26",
+    "updated": "2026-12-02",
     "subject": 157,
     "product": "RNRSD",
     "variables": [
@@ -122,7 +124,8 @@
           "2021/22": "2021/22",
           "2022/23": "2022/23",
           "2023/24": "2023/24",
-          "2024/25": "2024/25"
+          "2024/25": "2024/25",
+          "2025/26": "2025/26"
         }
       },
       {
@@ -147,7 +150,7 @@
   },
   "SDILGDCLASS": {
     "label": "Surface defects instructed",
-    "updated": "2026-07-01",
+    "updated": "2026-12-02",
     "subject": 157,
     "product": "RNRSD",
     "variables": [
@@ -162,7 +165,8 @@
         "code": "TLIST(A1)",
         "name": "Financial year",
         "values": {
-          "2024/25": "2024/25"
+          "2024/25": "2024/25",
+          "2025/26": "2025/26"
         }
       },
       {
@@ -199,7 +203,7 @@
   },
   "SDRLGDCLASS": {
     "label": "Surface defects repaired",
-    "updated": "2026-07-01",
+    "updated": "2026-12-02",
     "subject": 157,
     "product": "RNRSD",
     "variables": [
@@ -214,7 +218,8 @@
         "code": "TLIST(A1)",
         "name": "Financial year",
         "values": {
-          "2024/25": "2024/25"
+          "2024/25": "2024/25",
+          "2025/26": "2025/26"
         }
       },
       {
@@ -251,7 +256,7 @@
   },
   "RDLENGLGD": {
     "label": "Road Lengths by Class",
-    "updated": "2025-11-26",
+    "updated": "2026-12-02",
     "subject": 157,
     "product": "RNRL",
     "variables": [
@@ -272,7 +277,8 @@
           "2021/22": "2021/22",
           "2022/23": "2022/23",
           "2023/24": "2023/24",
-          "2024/25": "2024/25"
+          "2024/25": "2024/25",
+          "2025/26": "2025/26"
         }
       },
       {
