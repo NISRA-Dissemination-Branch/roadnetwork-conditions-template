@@ -25,7 +25,7 @@ window.addEventListener("DOMContentLoaded", async () => {
         .filter(row => row["Statistic"] == "Total length of roads" && row["Financial Year"] == latest_year && row["Local Government District"] == "Northern Ireland")
         .map(col => col["All Road Type"])[0];
 
-    // BuildR display value: 25,970
+    // BuildR display value: 26,001
     const headline_1 = headline_1_raw.toLocaleString("en-GB", {
         minimumFractionDigits: 0,
         maximumFractionDigits: 0
